@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>850</width>
+    <height>504</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Don't Say The Word (Qt Edition by Jarred)</string>
+  </property>
+  <property name="windowIcon">
+   <iconset theme="./gameico.ico">
+    <normaloff>gameico.ico</normaloff>gameico.ico</iconset>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QMainWindow {
+	background: qlineargradient(spread:pad, x1:0, y1:1, x2:0, y2:0, stop:0 rgba(0, 0, 0, 255), stop:0.05 rgba(14, 8, 73, 255), stop:0.36 rgba(28, 17, 145, 255), stop:0.6 rgba(126, 14, 81, 255), stop:0.75 rgba(234, 11, 11, 255), stop:0.79 rgba(244, 70, 5, 255), stop:0.86 rgba(255, 136, 0, 255), stop:0.935 rgba(239, 236, 55, 255));
+}</string>
+  </property>
+  <property name="documentMode">
+   <bool>false</bool>
+  </property>
+  <widget class="QWidget" name="centralWidget">
+   <layout class="QVBoxLayout" name="verticalLayout_2">
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayout">
+      <property name="leftMargin">
+       <number>23</number>
+      </property>
+      <property name="rightMargin">
+       <number>23</number>
+      </property>
+      <item>
+       <widget class="QLabel" name="lblTimer">
+        <property name="styleSheet">
+         <string notr="true">QLabel {
+	color: rgb(255, 255, 255);
+	
+	font: 14pt &quot;MS Shell Dlg 2&quot;;
+}</string>
+        </property>
+        <property name="text">
+         <string>Press Start to play</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="horizontalSpacer">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>40</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QLabel" name="lblScore">
+        <property name="styleSheet">
+         <string notr="true">QLabel {
+	color: rgb(255, 255, 255);
+	
+	font: 14pt &quot;MS Shell Dlg 2&quot;;
+}</string>
+        </property>
+        <property name="text">
+         <string>Press Start to play</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <layout class="QVBoxLayout" name="verticalLayout">
+      <item>
+       <widget class="QLabel" name="label">
+        <property name="styleSheet">
+         <string notr="true">QLabel {
+	color: rgb(255, 255, 255);
+	font: 48pt &quot;MS Shell Dlg 2&quot;;
+}</string>
+        </property>
+        <property name="text">
+         <string>Press Start to play</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayout_2">
+      <property name="leftMargin">
+       <number>23</number>
+      </property>
+      <property name="rightMargin">
+       <number>23</number>
+      </property>
+      <item>
+       <widget class="QPushButton" name="correctBtn">
+        <property name="styleSheet">
+         <string notr="true">QPushButton {
+	background-color:#44c767;
+	border-radius:64px;
+	border:1px solid #18ab29;
+	display:inline-block;
+	cursor:pointer;
+	color:#ffffff;
+	font-family:Arial;
+	font-size:17px;
+	padding:16px 31px;
+	text-decoration:none;
+	text-shadow:0px 1px 0px #2f6627;
+}
+QPushButton:hover {
+	background-color:#5cbf2a;
+}
+QPushButton:active {
+	position:relative;
+	top:1px;
+}</string>
+        </property>
+        <property name="text">
+         <string>Correct</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="skipBtn">
+        <property name="styleSheet">
+         <string notr="true">QPushButton {
+	background-color:#c74566;
+	border-radius:28px;
+	border:1px solid #e62222;
+	display:inline-block;
+	cursor:pointer;
+	color:#ffffff;
+	font-family:Arial;
+	font-size:17px;
+	padding:16px 31px;
+	text-decoration:none;
+	text-shadow:0px 1px 0px #28662c;
+}
+QPushButton:hover {
+	background-color:#bd2a7d;
+}
+QPushButton:active {
+	position:relative;
+	top:1px;
+}</string>
+        </property>
+        <property name="text">
+         <string>Skip</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="startBtn">
+        <property name="styleSheet">
+         <string notr="true">QPushButton {
+	background-color:#44c767;
+	border-radius:64px;
+	border:1px solid #18ab29;
+	display:inline-block;
+	cursor:pointer;
+	color:#ffffff;
+	font-family:Arial;
+	font-size:17px;
+	padding:16px 31px;
+	text-decoration:none;
+	text-shadow:0px 1px 0px #2f6627;
+}
+QPushButton:hover {
+	background-color:#5cbf2a;
+}
+QPushButton:active {
+	position:relative;
+	top:1px;
+}</string>
+        </property>
+        <property name="text">
+         <string>Start</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <layoutdefault spacing="6" margin="11"/>
+ <resources/>
+ <connections/>
+</ui>
